@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magilabs.ca/sitemap.xml

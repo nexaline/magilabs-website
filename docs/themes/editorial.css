@@ -1,0 +1,29 @@
+/* Theme: Editorial. Large serif type, strong contrast, thin rules, magazine layout. */
+:root {
+  --bg: #F5F1EA; --bg-alt: #ECE6DC; --surface: transparent; --surface-border: #1A1F2B;
+  --text: #1A1F2B; --muted: #4A4F5C; --heading: #0B0F1A;
+  --accent: #A5541A; --accent-hover: #87440F; --on-accent: #FFFFFF; --focus: #A5541A;
+  --btn2-bg: transparent; --btn2-text: #0B0F1A; --btn2-border: #0B0F1A;
+  --header-bg: #F5F1EA; --header-border: #0B0F1A; --menu-bg: #F5F1EA;
+  --hero-bg: #F5F1EA; --radius: 0; --radius-sm: 0; --shadow: none; --blur: none;
+  --font-head: "Georgia", "Times New Roman", serif; --h-weight: 700; --h-spacing: -0.02em;
+  --h1-size: clamp(2.4rem, 6vw, 4.5rem);
+  --logo-ondark: none; --logo-onlight: inline-block;
+}
+h2 { border-top: 3px solid #0B0F1A; padding-top: .6rem; font-size: clamp(2rem, 4vw, 3rem); }
+.hero { border-bottom: 1px solid #0B0F1A; }
+.eyebrow { color: #0B0F1A; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: .2rem; }
+.lead { font-family: Georgia, serif; font-size: 1.3rem; color: #2A2F3B; }
+[dir="rtl"] .lead { font-family: var(--font-rtl); }
+.card, .service { border-width: 0; border-top: 1px solid #0B0F1A; }
+.services-grid { gap: 2rem 2.5rem; }
+.service { padding: 1.25rem 0 0; }
+.service-num { font-family: Georgia, serif; font-size: 2rem; font-weight: 400; color: var(--accent); }
+.step { background: transparent; border-top: 1px solid #0B0F1A; padding: 1.25rem 0 0; }
+.step-num { background: none; color: var(--accent); font-family: Georgia, serif; font-size: 2rem; width: auto; height: auto; }
+.theme-card { background: #FFFDF9; border: 1px solid #0B0F1A; }
+.about-text p:first-child::first-letter { font-family: Georgia, serif; float: inline-start; font-size: 3.4em; line-height: .9; padding-inline-end: .1em; color: var(--accent); }
+.contact-form { border: 1px solid #0B0F1A; }
+.contact-form input, .contact-form select, .contact-form textarea { background: #FFFDF9; border-color: #0B0F1A; }
+.btn { text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; }
+[dir="rtl"] .btn { letter-spacing: 0; }

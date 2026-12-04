@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cosmic",
+    "swatch": { "bg": "#0B1633", "surface": "#16244A", "accent": "#C8732E", "text": "#FFFFFF" },
+    "name": { "en": "Cosmic", "fa": "کیهانی", "ar": "كوني", "tr": "Kozmik", "fr": "Cosmique" },
+    "desc": {
+      "en": "Deep navy and copper, taken from our logo.",
+      "fa": "سرمه‌ای عمیق و مسی، برگرفته از لوگوی ما.",
+      "ar": "كحلي عميق ونحاسي، مأخوذ من شعارنا.",
+      "tr": "Logomuzdan alınan koyu lacivert ve bakır.",
+      "fr": "Bleu marine profond et cuivre, tirés de notre logo."
+    }
+  },
+  {
+    "id": "solid",
+    "swatch": { "bg": "#FFFFFF", "surface": "#0E1B3D", "accent": "#C8732E", "text": "#0E1B3D" },
+    "name": { "en": "Solid", "fa": "ساده و محکم", "ar": "صلب", "tr": "Klasik", "fr": "Classique" },
+    "desc": {
+      "en": "Solid colour blocks and a clear, familiar structure.",
+      "fa": "بلوک‌های رنگی یکدست و ساختاری روشن و آشنا.",
+      "ar": "كتل لونية صلبة وبنية واضحة ومألوفة.",
+      "tr": "Düz renk blokları ve net, tanıdık bir yapı.",
+      "fr": "Aplats de couleur et structure claire et familière."
+    }
+  },
+  {
+    "id": "glass",
+    "swatch": { "bg": "#14264F", "surface": "rgba(255,255,255,0.16)", "accent": "#E08A45", "text": "#FFFFFF" },
+    "name": { "en": "Glass", "fa": "شیشه‌ای", "ar": "زجاجي", "tr": "Cam", "fr": "Verre" },
+    "desc": {
+      "en": "Frosted, layered panels over soft colour.",
+      "fa": "پنل‌های مات و لایه‌لایه روی رنگ‌های نرم.",
+      "ar": "ألواح شفافة متعددة الطبقات فوق ألوان ناعمة.",
+      "tr": "Yumuşak renkler üzerinde buzlu, katmanlı paneller.",
+      "fr": "Panneaux givrés et superposés sur des couleurs douces."
+    }
+  },
+  {
+    "id": "light",
+    "swatch": { "bg": "#FFFFFF", "surface": "#EEF1F5", "accent": "#A95A1D", "text": "#0E1B3D" },
+    "name": { "en": "Light Minimal", "fa": "روشن و مینیمال", "ar": "فاتح بسيط", "tr": "Açık Minimal", "fr": "Clair minimal" },
+    "desc": {
+      "en": "White and cool grey, navy text, orange only as an accent.",
+      "fa": "سفید و خاکستری سرد، متن سرمه‌ای، نارنجی فقط برای تأکید.",
+      "ar": "أبيض ورمادي بارد، نص كحلي، والبرتقالي للتمييز فقط.",
+      "tr": "Beyaz ve soğuk gri, lacivert metin, turuncu yalnızca vurgu.",
+      "fr": "Blanc et gris froid, texte marine, orange en simple accent."
+    }
+  },
+  {
+    "id": "editorial",
+    "swatch": { "bg": "#F5F1EA", "surface": "#111827", "accent": "#C8732E", "text": "#111827" },
+    "name": { "en": "Editorial", "fa": "مجله‌ای", "ar": "تحريري", "tr": "Editoryal", "fr": "Éditorial" },
+    "desc": {
+      "en": "Large type, strong contrast, a magazine-style layout.",
+      "fa": "حروف درشت، کنتراست قوی، چیدمانی مثل مجله.",
+      "ar": "خط كبير وتباين قوي وتخطيط بأسلوب المجلات.",
+      "tr": "Büyük yazı, güçlü kontrast, dergi tarzı düzen.",
+      "fr": "Grande typographie, fort contraste, mise en page magazine."
+    }
+  }
+]

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://magilabs.ca/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://magilabs.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://magilabs.ca/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://magilabs.ca/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://magilabs.ca/tr/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://magilabs.ca/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://magilabs.ca/en/"/>
+  </url>
+  <url>
+    <loc>https://magilabs.ca/fa/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://magilabs.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://magilabs.ca/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://magilabs.ca/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://magilabs.ca/tr/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://magilabs.ca/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://magilabs.ca/en/"/>
+  </url>
+  <url>
+    <loc>https://magilabs.ca/ar/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://magilabs.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://magilabs.ca/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://magilabs.ca/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://magilabs.ca/tr/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://magilabs.ca/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://magilabs.ca/en/"/>
+  </url>
+  <url>
+    <loc>https://magilabs.ca/tr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://magilabs.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://magilabs.ca/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://magilabs.ca/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://magilabs.ca/tr/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://magilabs.ca/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://magilabs.ca/en/"/>
+  </url>
+  <url>
+    <loc>https://magilabs.ca/fr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://magilabs.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://magilabs.ca/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://magilabs.ca/ar/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://magilabs.ca/tr/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://magilabs.ca/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://magilabs.ca/en/"/>
+  </url>
+</urlset>

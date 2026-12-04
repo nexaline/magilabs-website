@@ -1,0 +1,20 @@
+/* Theme: Solid. Clear, familiar blocks of colour; navy bands, white content. */
+:root {
+  --bg: #FFFFFF; --bg-alt: #F1F3F6; --surface: #FFFFFF; --surface-border: #DDE2EA;
+  --text: #1E2A44; --muted: #56627A; --heading: #0E1B3D;
+  --accent: #B8621F; --accent-hover: #9E5217; --on-accent: #FFFFFF; --focus: #B8621F;
+  --btn2-bg: transparent; --btn2-text: #FFFFFF; --btn2-border: rgba(255,255,255,.6);
+  --header-bg: #0E1B3D; --header-border: #0E1B3D; --menu-bg: #FFFFFF;
+  --hero-bg: #0E1B3D; --radius: 6px; --radius-sm: 4px; --shadow: 0 2px 6px rgba(14,27,61,.08); --blur: none;
+  --logo-ondark: inline-block; --logo-onlight: none;
+}
+/* Header and hero sit on navy: keep their text light */
+.site-header .menu summary { color: #FFFFFF; border-color: rgba(255,255,255,.45); }
+.site-header .menu-theme summary { border-color: #E08E4B; }
+.hero h1 { color: #FFFFFF; }
+.hero .lead { color: #C9D1E0; }
+.hero .eyebrow { color: #E59A5C; }
+.hero .btn-primary { background: #D07B36; color: #0E1B3D; }
+.site-footer { background: #0E1B3D; color: #C9D1E0; border: 0; }
+.site-footer .logo-ondark { display: inline-block; }
+.step { background: #FFFFFF; box-shadow: var(--shadow); }

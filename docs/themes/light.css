@@ -1,0 +1,11 @@
+/* Theme: Light Minimal. White and cool grey, navy text, orange only as the accent. */
+:root {
+  --bg: #FFFFFF; --bg-alt: #F3F5F8; --surface: #FFFFFF; --surface-border: #E1E5EC;
+  --text: #24304A; --muted: #5B667C; --heading: #0E1B3D;
+  --accent: #A95A1D; --accent-hover: #8E4B17; --on-accent: #FFFFFF; --focus: #A95A1D;
+  --btn2-bg: transparent; --btn2-text: #0E1B3D; --btn2-border: #C5CCD8;
+  --header-bg: rgba(255,255,255,.92); --header-border: #E8EBF0; --menu-bg: #FFFFFF;
+  --hero-bg: #FFFFFF; --radius: 12px; --radius-sm: 8px; --shadow: none; --blur: saturate(140%) blur(8px);
+  --logo-ondark: none; --logo-onlight: inline-block;
+}
+.step { background: #FFFFFF; border: 1px solid var(--surface-border); border-top: 2px solid var(--accent); }

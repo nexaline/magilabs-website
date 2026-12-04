@@ -1,0 +1,11 @@
+/* Theme: Cosmic (default). Deep navy + copper from the logo. */
+:root {
+  --bg: #0B1633; --bg-alt: #0F1D40; --surface: #15244B; --surface-border: rgba(255,255,255,.10);
+  --text: #E6EAF3; --muted: #A9B3C6; --heading: #FFFFFF;
+  --accent: #D07B36; --accent-hover: #E08E4B; --on-accent: #0B1633; --focus: #F2A35E;
+  --btn2-bg: transparent; --btn2-text: #FFFFFF; --btn2-border: rgba(255,255,255,.35);
+  --header-bg: rgba(11,22,51,.88); --header-border: rgba(255,255,255,.08); --menu-bg: #15244B;
+  --hero-bg: radial-gradient(ellipse 70% 60% at 30% 40%, rgba(208,123,54,.14), transparent 70%), radial-gradient(ellipse 60% 80% at 80% 10%, rgba(80,120,220,.16), transparent 70%), #0B1633;
+  --radius: 16px; --radius-sm: 10px; --blur: saturate(140%) blur(10px);
+  --logo-ondark: inline-block; --logo-onlight: none;
+}

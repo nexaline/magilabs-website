@@ -1,0 +1,15 @@
+{
+  "url": "https://magilabs.ca",
+  "email": "",
+  "phone": "",
+  "persianName": "",
+  "defaultTheme": "cosmic",
+  "languages": ["en", "fa", "ar", "tr", "fr"],
+  "aiTranslated": ["ar", "tr", "fr"],
+  "rtl": ["fa", "ar"],
+  "logoFull": { "src": "assets/logo-full.png", "width": 520, "height": 520 },
+  "logoHeaderOnDark": { "src": "assets/logo-header-ondark.png", "width": 220, "height": 48 },
+  "logoHeaderOnLight": { "src": "assets/logo-header-onlight.png", "width": 220, "height": 48 },
+  "ogImage": "assets/og-image.png",
+  "favicon": "assets/favicon.png"
+}

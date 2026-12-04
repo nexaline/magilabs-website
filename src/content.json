@@ -1,0 +1,506 @@
+{
+  "en": {
+    "langName": "English",
+    "meta": {
+      "title": "MAGI Labs | Web Design, Apps & AI Phone Answering in Cochrane, Alberta",
+      "description": "MAGI Labs builds websites, Android apps, dispatch apps and AI phone systems for local businesses in Cochrane, Calgary and across Alberta. Multilingual, fast and SEO-ready.",
+      "ogLocale": "en_CA"
+    },
+    "ui": {
+      "skip": "Skip to content",
+      "language": "Language",
+      "theme": "Theme",
+      "quote": "Request a quote",
+      "aiNote": "Translated with AI. Talk to us directly in your language.",
+      "aiNoteLink": "Contact us",
+      "logoAlt": "MAGI Labs logo: a Magi scholar watching the stars",
+      "headerLogoAlt": "MAGI Labs"
+    },
+    "hero": {
+      "eyebrow": "Cochrane, Alberta",
+      "h1": "Websites, apps and AI phone systems for local businesses.",
+      "sub": "Built in Cochrane for businesses in Calgary and across Alberta, in the languages you and your customers speak.",
+      "primary": "Request a quote",
+      "secondary": "See our services"
+    },
+    "services": {
+      "title": "Services",
+      "intro": "Built for how a local business actually runs: barbershops and salons, clinics and dental offices, mechanics, restaurants and cafes, cleaners, shops, trucking companies, ranches, trades and real estate offices.",
+      "items": [
+        {
+          "id": "websites",
+          "title": "Websites",
+          "text": "Web design in Cochrane and Calgary: a custom site that loads fast, is easy to find on Google and speaks your customers' language.",
+          "points": ["Custom design", "Multilingual", "Switchable themes", "Fast on any phone", "SEO-ready for local search"]
+        },
+        {
+          "id": "ai-phone",
+          "title": "AI phone system",
+          "text": "AI phone answering with its own phone number. It answers calls in English, takes orders, bookings and messages, confirms the details back to the caller, then reports to you in your own language: Arabic, Turkish or Persian.",
+          "points": ["Orders, bookings and messages", "Details confirmed with the caller", "Reports in Arabic, Turkish or Persian", "Can transfer the call to a person", "Callers are told it is an AI assistant and that the call may be recorded"]
+        },
+        {
+          "id": "dispatch",
+          "title": "Dispatch and fleet management app",
+          "text": "A dispatch app for trucking and other local service businesses in Alberta, with roles for admin, manager, dispatcher and driver. Drivers see a simpler version.",
+          "points": ["Leads, bookings and price estimates", "Trip assignment", "In-app calling and messaging", "Driver gets customer details and one-tap navigation to the pickup in Google Maps", "Automatic ETA notifications to the customer", "Photo capture and sending"]
+        },
+        {
+          "id": "android",
+          "title": "Android apps",
+          "text": "Custom Android apps built around your business, for your customers or for your team.",
+          "points": []
+        },
+        {
+          "id": "integration",
+          "title": "AI and API integration",
+          "text": "Connect AI and other services to the tools your business already uses.",
+          "points": []
+        }
+      ],
+      "later": "Coming later: robotics and electronic devices.",
+      "cta": "Request a quote"
+    },
+    "themes": {
+      "title": "See this site in your style",
+      "text": "This website is our portfolio. The content stays the same; only the design changes. Pick a style and the whole site switches. Whatever look you want, we can build it.",
+      "apply": "Apply this style",
+      "active": "Active"
+    },
+    "how": {
+      "title": "How it works",
+      "steps": [
+        { "title": "Talk to us", "text": "Tell us about your business and what you need, in English or your own language." },
+        { "title": "Get a clear plan", "text": "We show you what we will build, how long it takes and what it costs before any work starts." },
+        { "title": "We build it", "text": "We design, build and test, and you see progress along the way." },
+        { "title": "Launch and support", "text": "We put it live and stay close by in Cochrane for changes and support." }
+      ]
+    },
+    "about": {
+      "title": "About MAGI Labs",
+      "paragraphs": [
+        "MAGI Labs is a local technology company based in Cochrane, Alberta. The Magi were the star-watching scholars of ancient Persia, people who studied the sky to understand the world. We carry that idea into today's tools.",
+        "MAGI Labs was founded by Mohammad, an IT professional, pilot and aviator, whose work has always been in places where precision matters and details can't be skipped.",
+        "We build websites, apps and AI phone systems for local businesses, in the languages your customers and your family actually speak. Whether you run a salon in Cochrane or a restaurant in Calgary, you shouldn't need perfect English to run a modern business."
+      ]
+    },
+    "contact": {
+      "title": "Request a quote",
+      "text": "Tell us about your business and what you need. We will get back to you with a clear quote.",
+      "name": "Your name",
+      "business": "Business name",
+      "langPref": "Preferred language",
+      "message": "What do you need?",
+      "send": "Send request",
+      "email": "Email",
+      "phone": "Phone",
+      "pending": "Phone and email will be listed here soon."
+    },
+    "footer": { "line": "Local technology company in Cochrane, Alberta." },
+    "schema": { "serviceArea": ["Cochrane", "Calgary", "Alberta"] }
+  },
+
+  "fa": {
+    "langName": "فارسی",
+    "meta": {
+      "title": "MAGI Labs | طراحی سایت، اپلیکیشن و منشی تلفنی هوشمند در کلگری و آلبرتا",
+      "description": "MAGI Labs در کاکرن، آلبرتا، برای کسب‌وکارهای محلی وب‌سایت، اپلیکیشن اندروید، اپ دیسپچ و سیستم پاسخگویی تلفنی هوش مصنوعی می‌سازد؛ چندزبانه، سریع و آماده برای گوگل.",
+      "ogLocale": "fa_IR"
+    },
+    "ui": {
+      "skip": "رفتن به محتوا",
+      "language": "زبان",
+      "theme": "طرح",
+      "quote": "درخواست قیمت",
+      "aiNote": "",
+      "aiNoteLink": "",
+      "logoAlt": "لوگوی MAGI Labs: دانشمندی از مغان در حال تماشای ستارگان",
+      "headerLogoAlt": "MAGI Labs"
+    },
+    "hero": {
+      "eyebrow": "کاکرن، آلبرتا",
+      "h1": "وب‌سایت، اپلیکیشن و منشی تلفنی هوشمند برای کسب‌وکارهای محلی.",
+      "sub": "ساخته‌شده در کاکرن، برای کسب‌وکارهای کلگری و سراسر آلبرتا، به زبانی که شما و مشتریانتان با آن حرف می‌زنید.",
+      "primary": "درخواست قیمت",
+      "secondary": "خدمات ما"
+    },
+    "services": {
+      "title": "خدمات",
+      "intro": "برای کار واقعی یک کسب‌وکار محلی ساخته شده: آرایشگاه و سالن زیبایی، کلینیک و دندانپزشکی، تعمیرگاه، رستوران و کافه، خدمات نظافت، فروشگاه، شرکت‌های حمل‌ونقل، رنچ‌ها، پیمانکاران و دفاتر املاک.",
+      "items": [
+        {
+          "id": "websites",
+          "title": "وب‌سایت",
+          "text": "سایتی اختصاصی که سریع باز می‌شود، در گوگل راحت پیدا می‌شود و به زبان مشتریان شما حرف می‌زند.",
+          "points": ["طراحی اختصاصی", "چندزبانه", "طرح‌های قابل تعویض", "سریع روی هر گوشی", "آماده برای جستجوی محلی گوگل"]
+        },
+        {
+          "id": "ai-phone",
+          "title": "منشی تلفنی هوش مصنوعی",
+          "text": "یک شماره تلفن اختصاصی که تماس‌ها را به انگلیسی جواب می‌دهد، سفارش، رزرو و پیغام می‌گیرد، جزئیات را برای تماس‌گیرنده تکرار و تأیید می‌کند و بعد گزارش را به زبان خود شما می‌فرستد: فارسی، عربی یا ترکی.",
+          "points": ["سفارش، رزرو و پیغام", "تأیید جزئیات با تماس‌گیرنده", "گزارش به فارسی، عربی یا ترکی", "امکان وصل کردن تماس به یک نفر", "به تماس‌گیرنده گفته می‌شود که با دستیار هوش مصنوعی صحبت می‌کند و تماس ممکن است ضبط شود"]
+        },
+        {
+          "id": "dispatch",
+          "title": "اپ دیسپچ و مدیریت ناوگان",
+          "text": "برای شرکت‌های حمل‌ونقل و دیگر کسب‌وکارهای خدماتی، با نقش‌های مدیر کل، مدیر، دیسپچر و راننده. راننده نسخه‌ای ساده‌تر می‌بیند.",
+          "points": ["مشتریان احتمالی، رزروها و برآورد قیمت", "واگذاری سفر به راننده", "تماس و پیام درون اپ", "مشخصات مشتری و مسیریابی با یک لمس در گوگل مپ تا محل بارگیری", "اطلاع‌رسانی خودکار زمان رسیدن به مشتری", "گرفتن و ارسال عکس"]
+        },
+        {
+          "id": "android",
+          "title": "اپلیکیشن اندروید",
+          "text": "اپ اندروید اختصاصی برای کسب‌وکار شما، برای مشتریان یا برای تیم شما.",
+          "points": []
+        },
+        {
+          "id": "integration",
+          "title": "اتصال هوش مصنوعی و API",
+          "text": "هوش مصنوعی و سرویس‌های دیگر را به ابزارهایی که همین حالا استفاده می‌کنید وصل می‌کنیم.",
+          "points": []
+        }
+      ],
+      "later": "به‌زودی: رباتیک و دستگاه‌های الکترونیکی.",
+      "cta": "درخواست قیمت"
+    },
+    "themes": {
+      "title": "این سایت را به سلیقه خودتان ببینید",
+      "text": "این وب‌سایت نمونه‌کار ماست. محتوا ثابت می‌ماند و فقط طراحی عوض می‌شود. یک طرح انتخاب کنید تا کل سایت تغییر کند. هر ظاهری که بخواهید، می‌سازیم.",
+      "apply": "اعمال این طرح",
+      "active": "فعال"
+    },
+    "how": {
+      "title": "روند کار",
+      "steps": [
+        { "title": "با ما صحبت کنید", "text": "از کسب‌وکارتان و نیازتان بگویید، به فارسی یا انگلیسی." },
+        { "title": "یک برنامه روشن", "text": "قبل از شروع کار می‌گوییم چه می‌سازیم، چقدر طول می‌کشد و هزینه‌اش چقدر است." },
+        { "title": "ساخت", "text": "طراحی، ساخت و آزمایش می‌کنیم و شما در طول کار پیشرفت را می‌بینید." },
+        { "title": "راه‌اندازی و پشتیبانی", "text": "کار را آنلاین می‌کنیم و برای تغییرات و پشتیبانی، همین‌جا در کاکرن در دسترسیم." }
+      ]
+    },
+    "about": {
+      "title": "درباره MAGI Labs",
+      "paragraphs": [
+        "MAGI Labs یک شرکت فناوری محلی در کاکرن، آلبرتا است. مغان، دانشمندان ستاره‌شناس ایران باستان بودند؛ کسانی که آسمان را مطالعه می‌کردند تا جهان را بفهمند. ما همین نگاه را به ابزارهای امروز می‌آوریم.",
+        "MAGI Labs را محمد بنیان گذاشته است؛ متخصص فناوری اطلاعات، خلبان و اهل پرواز، که همیشه در جاهایی کار کرده که دقت مهم است و از هیچ جزئیاتی نمی‌شود گذشت.",
+        "ما برای کسب‌وکارهای محلی وب‌سایت، اپلیکیشن و منشی تلفنی هوشمند می‌سازیم، به زبانی که مشتریان و خانواده شما واقعاً با آن حرف می‌زنند. چه سالن زیبایی در کاکرن داشته باشید و چه رستورانی در کلگری، برای اداره یک کسب‌وکار مدرن لازم نیست انگلیسی‌تان بی‌نقص باشد."
+      ]
+    },
+    "contact": {
+      "title": "درخواست قیمت",
+      "text": "از کسب‌وکارتان و نیازتان بگویید. با یک قیمت روشن به شما خبر می‌دهیم.",
+      "name": "نام شما",
+      "business": "نام کسب‌وکار",
+      "langPref": "زبان دلخواه",
+      "message": "به چه چیزی نیاز دارید؟",
+      "send": "ارسال درخواست",
+      "email": "ایمیل",
+      "phone": "تلفن",
+      "pending": "شماره تلفن و ایمیل به‌زودی اینجا قرار می‌گیرد."
+    },
+    "footer": { "line": "شرکت فناوری محلی در کاکرن، آلبرتا." },
+    "schema": { "serviceArea": ["Cochrane", "Calgary", "Alberta"] }
+  },
+
+  "ar": {
+    "langName": "العربية",
+    "meta": {
+      "title": "MAGI Labs | تصميم مواقع وتطبيقات ورد آلي على الهاتف في كالغاري وألبرتا",
+      "description": "تبني MAGI Labs من كوكرين في ألبرتا مواقع إلكترونية وتطبيقات أندرويد وتطبيقات توزيع وأنظمة رد هاتفي بالذكاء الاصطناعي للأعمال المحلية. متعددة اللغات وسريعة وجاهزة لمحركات البحث.",
+      "ogLocale": "ar_AR"
+    },
+    "ui": {
+      "skip": "انتقل إلى المحتوى",
+      "language": "اللغة",
+      "theme": "التصميم",
+      "quote": "اطلب عرض سعر",
+      "aiNote": "تمت الترجمة بالذكاء الاصطناعي. تحدث معنا مباشرة بلغتك.",
+      "aiNoteLink": "تواصل معنا",
+      "logoAlt": "شعار MAGI Labs: عالم من المجوس يراقب النجوم",
+      "headerLogoAlt": "MAGI Labs"
+    },
+    "hero": {
+      "eyebrow": "كوكرين، ألبرتا",
+      "h1": "مواقع وتطبيقات وأنظمة رد هاتفي بالذكاء الاصطناعي للأعمال المحلية.",
+      "sub": "من كوكرين إلى الأعمال في كالغاري وفي كل ألبرتا، باللغات التي تتحدثها أنت وزبائنك.",
+      "primary": "اطلب عرض سعر",
+      "secondary": "خدماتنا"
+    },
+    "services": {
+      "title": "الخدمات",
+      "intro": "مصممة لطريقة عمل النشاط المحلي فعلاً: صالونات الحلاقة والتجميل، العيادات وأطباء الأسنان، الميكانيكيون، المطاعم والمقاهي، شركات التنظيف، المتاجر، شركات النقل بالشاحنات، المزارع، الحرفيون ومكاتب العقارات.",
+      "items": [
+        {
+          "id": "websites",
+          "title": "المواقع الإلكترونية",
+          "text": "موقع مخصص سريع التحميل، يسهل العثور عليه في جوجل، ويتحدث لغة زبائنك.",
+          "points": ["تصميم مخصص", "متعدد اللغات", "تصاميم قابلة للتبديل", "سريع على أي هاتف", "جاهز للبحث المحلي"]
+        },
+        {
+          "id": "ai-phone",
+          "title": "نظام الرد الهاتفي بالذكاء الاصطناعي",
+          "text": "رقم هاتف مخصص يرد على المكالمات بالإنجليزية، ويستقبل الطلبات والحجوزات والرسائل، ويؤكد التفاصيل مع المتصل، ثم يرسل لك تقريراً بلغتك: العربية أو التركية أو الفارسية.",
+          "points": ["طلبات وحجوزات ورسائل", "تأكيد التفاصيل مع المتصل", "تقارير بالعربية أو التركية أو الفارسية", "يمكن تحويل المكالمة إلى شخص", "يُبلَّغ المتصل بأنه يتحدث مع مساعد ذكاء اصطناعي وأن المكالمة قد تُسجَّل"]
+        },
+        {
+          "id": "dispatch",
+          "title": "تطبيق التوزيع وإدارة الأسطول",
+          "text": "لشركات النقل بالشاحنات وأعمال الخدمات المحلية الأخرى، بأدوار للمسؤول والمدير والموزّع والسائق. يرى السائق نسخة أبسط.",
+          "points": ["العملاء المحتملون والحجوزات وتقديرات الأسعار", "تعيين الرحلات", "اتصال ومراسلة داخل التطبيق", "بيانات العميل وملاحة بلمسة واحدة إلى موقع الاستلام في خرائط جوجل", "إشعارات تلقائية للعميل بموعد الوصول", "التقاط الصور وإرسالها"]
+        },
+        {
+          "id": "android",
+          "title": "تطبيقات أندرويد",
+          "text": "تطبيقات أندرويد مخصصة لنشاطك، لزبائنك أو لفريقك.",
+          "points": []
+        },
+        {
+          "id": "integration",
+          "title": "تكامل الذكاء الاصطناعي وواجهات API",
+          "text": "نربط الذكاء الاصطناعي والخدمات الأخرى بالأدوات التي يستخدمها نشاطك بالفعل.",
+          "points": []
+        }
+      ],
+      "later": "قريباً: الروبوتات والأجهزة الإلكترونية.",
+      "cta": "اطلب عرض سعر"
+    },
+    "themes": {
+      "title": "شاهد هذا الموقع بأسلوبك",
+      "text": "هذا الموقع هو معرض أعمالنا. يبقى المحتوى كما هو ويتغير التصميم فقط. اختر أسلوباً وسيتغير الموقع بالكامل. أي شكل تريده، نستطيع بناءه.",
+      "apply": "طبّق هذا الأسلوب",
+      "active": "مفعّل"
+    },
+    "how": {
+      "title": "كيف نعمل",
+      "steps": [
+        { "title": "تحدث معنا", "text": "أخبرنا عن نشاطك وما تحتاجه، بالإنجليزية أو بلغتك." },
+        { "title": "خطة واضحة", "text": "نوضح لك ما سنبنيه والمدة والتكلفة قبل بدء أي عمل." },
+        { "title": "نبنيه", "text": "نصمم ونبني ونختبر، وترى التقدم خلال العمل." },
+        { "title": "الإطلاق والدعم", "text": "نطلقه ونبقى قريبين منك في كوكرين للتعديلات والدعم." }
+      ]
+    },
+    "about": {
+      "title": "عن MAGI Labs",
+      "paragraphs": [
+        "MAGI Labs شركة تقنية محلية مقرها كوكرين في ألبرتا. كان المجوس علماء فارس القديمة الذين راقبوا النجوم ودرسوا السماء ليفهموا العالم. ونحن نحمل هذه الفكرة إلى أدوات اليوم.",
+        "أسس محمد MAGI Labs، وهو متخصص في تقنية المعلومات وطيار، عمل دائماً في أماكن تهم فيها الدقة ولا يمكن فيها تجاوز التفاصيل.",
+        "نبني مواقع وتطبيقات وأنظمة رد هاتفي بالذكاء الاصطناعي للأعمال المحلية، باللغات التي يتحدثها زبائنك وعائلتك فعلاً. سواء كنت تدير صالوناً في كوكرين أو مطعماً في كالغاري، لا تحتاج إلى إنجليزية مثالية لتدير عملاً حديثاً."
+      ]
+    },
+    "contact": {
+      "title": "اطلب عرض سعر",
+      "text": "أخبرنا عن نشاطك وما تحتاجه، وسنعود إليك بعرض سعر واضح.",
+      "name": "اسمك",
+      "business": "اسم النشاط",
+      "langPref": "اللغة المفضلة",
+      "message": "ماذا تحتاج؟",
+      "send": "أرسل الطلب",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "pending": "سيُضاف رقم الهاتف والبريد الإلكتروني هنا قريباً."
+    },
+    "footer": { "line": "شركة تقنية محلية في كوكرين، ألبرتا." },
+    "schema": { "serviceArea": ["Cochrane", "Calgary", "Alberta"] }
+  },
+
+  "tr": {
+    "langName": "Türkçe",
+    "meta": {
+      "title": "MAGI Labs | Calgary ve Alberta'da Web Tasarım, Uygulama ve Yapay Zekâ Telefon Asistanı",
+      "description": "MAGI Labs, Alberta'nın Cochrane kasabasından yerel işletmeler için web siteleri, Android uygulamaları, sevkiyat uygulamaları ve yapay zekâ telefon sistemleri geliştirir. Çok dilli, hızlı ve SEO'ya hazır.",
+      "ogLocale": "tr_TR"
+    },
+    "ui": {
+      "skip": "İçeriğe geç",
+      "language": "Dil",
+      "theme": "Tema",
+      "quote": "Teklif isteyin",
+      "aiNote": "Yapay zekâ ile çevrildi. Bizimle doğrudan kendi dilinizde konuşun.",
+      "aiNoteLink": "Bize ulaşın",
+      "logoAlt": "MAGI Labs logosu: yıldızları izleyen bir Mecusi bilgin",
+      "headerLogoAlt": "MAGI Labs"
+    },
+    "hero": {
+      "eyebrow": "Cochrane, Alberta",
+      "h1": "Yerel işletmeler için web siteleri, uygulamalar ve yapay zekâ telefon sistemleri.",
+      "sub": "Cochrane'de, Calgary ve tüm Alberta'daki işletmeler için; sizin ve müşterilerinizin konuştuğu dillerde.",
+      "primary": "Teklif isteyin",
+      "secondary": "Hizmetlerimiz"
+    },
+    "services": {
+      "title": "Hizmetler",
+      "intro": "Yerel bir işletmenin gerçek işleyişine göre: berberler ve kuaförler, klinikler ve diş hekimleri, oto tamirciler, restoranlar ve kafeler, temizlik firmaları, dükkanlar, nakliye şirketleri, çiftlikler, ustalar ve emlak ofisleri.",
+      "items": [
+        {
+          "id": "websites",
+          "title": "Web siteleri",
+          "text": "Hızlı açılan, Google'da kolayca bulunan ve müşterilerinizin dilini konuşan özel bir site.",
+          "points": ["Özel tasarım", "Çok dilli", "Değiştirilebilir temalar", "Her telefonda hızlı", "Yerel aramaya hazır SEO"]
+        },
+        {
+          "id": "ai-phone",
+          "title": "Yapay zekâ telefon sistemi",
+          "text": "Size özel bir telefon numarası aramaları İngilizce yanıtlar; sipariş, rezervasyon ve mesaj alır, ayrıntıları arayanla teyit eder ve size kendi dilinizde rapor verir: Arapça, Türkçe veya Farsça.",
+          "points": ["Sipariş, rezervasyon ve mesaj", "Ayrıntılar arayanla teyit edilir", "Arapça, Türkçe veya Farsça rapor", "Aramayı bir kişiye aktarabilir", "Arayana bir yapay zekâ asistanıyla konuştuğu ve aramanın kaydedilebileceği söylenir"]
+        },
+        {
+          "id": "dispatch",
+          "title": "Sevkiyat ve filo yönetimi uygulaması",
+          "text": "Nakliye ve diğer yerel hizmet işletmeleri için; yönetici, müdür, sevkiyat sorumlusu ve sürücü rolleriyle. Sürücüler daha sade bir sürüm görür.",
+          "points": ["Potansiyel müşteriler, rezervasyonlar ve fiyat tahminleri", "Sefer atama", "Uygulama içi arama ve mesajlaşma", "Sürücüye müşteri bilgileri ve Google Haritalar'da alış noktasına tek dokunuşla yol tarifi", "Müşteriye otomatik varış süresi bildirimleri", "Fotoğraf çekme ve gönderme"]
+        },
+        {
+          "id": "android",
+          "title": "Android uygulamaları",
+          "text": "İşletmeniz için, müşterileriniz veya ekibiniz için özel Android uygulamaları.",
+          "points": []
+        },
+        {
+          "id": "integration",
+          "title": "Yapay zekâ ve API entegrasyonu",
+          "text": "Yapay zekâyı ve diğer hizmetleri, işletmenizin zaten kullandığı araçlara bağlıyoruz.",
+          "points": []
+        }
+      ],
+      "later": "Yakında: robotik ve elektronik cihazlar.",
+      "cta": "Teklif isteyin"
+    },
+    "themes": {
+      "title": "Bu siteyi kendi tarzınızda görün",
+      "text": "Bu web sitesi bizim portfolyomuz. İçerik aynı kalır, yalnızca tasarım değişir. Bir stil seçin, tüm site değişsin. Nasıl bir görünüm isterseniz, yapabiliriz.",
+      "apply": "Bu stili uygula",
+      "active": "Etkin"
+    },
+    "how": {
+      "title": "Nasıl çalışıyoruz",
+      "steps": [
+        { "title": "Bizimle konuşun", "text": "İşletmenizi ve ihtiyacınızı İngilizce ya da kendi dilinizde anlatın." },
+        { "title": "Net bir plan", "text": "İşe başlamadan önce ne yapacağımızı, ne kadar süreceğini ve maliyetini gösteririz." },
+        { "title": "Biz geliştiririz", "text": "Tasarlar, geliştirir ve test ederiz; ilerlemeyi süreç boyunca görürsünüz." },
+        { "title": "Yayın ve destek", "text": "Yayına alırız ve değişiklikler ile destek için Cochrane'de yakınınızdayız." }
+      ]
+    },
+    "about": {
+      "title": "MAGI Labs hakkında",
+      "paragraphs": [
+        "MAGI Labs, Alberta'nın Cochrane kasabasında yerel bir teknoloji şirketidir. Mecusiler, antik İran'ın yıldızları izleyen bilginleriydi; dünyayı anlamak için gökyüzünü incelerlerdi. Biz bu fikri bugünün araçlarına taşıyoruz.",
+        "MAGI Labs, bir bilişim uzmanı ve pilot olan Mohammad tarafından kuruldu. Hep hassasiyetin önemli olduğu, ayrıntıların atlanamadığı yerlerde çalıştı.",
+        "Yerel işletmeler için web siteleri, uygulamalar ve yapay zekâ telefon sistemleri geliştiriyoruz; müşterilerinizin ve ailenizin gerçekten konuştuğu dillerde. Cochrane'de bir kuaför ya da Calgary'de bir restoran işletiyor olun, modern bir işletme yönetmek için kusursuz İngilizceye ihtiyacınız yok."
+      ]
+    },
+    "contact": {
+      "title": "Teklif isteyin",
+      "text": "İşletmenizi ve ihtiyacınızı anlatın. Size net bir teklifle dönelim.",
+      "name": "Adınız",
+      "business": "İşletme adı",
+      "langPref": "Tercih ettiğiniz dil",
+      "message": "Neye ihtiyacınız var?",
+      "send": "Talebi gönder",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "pending": "Telefon ve e-posta yakında burada olacak."
+    },
+    "footer": { "line": "Cochrane, Alberta'da yerel bir teknoloji şirketi." },
+    "schema": { "serviceArea": ["Cochrane", "Calgary", "Alberta"] }
+  },
+
+  "fr": {
+    "langName": "Français",
+    "meta": {
+      "title": "MAGI Labs | Sites web, applications et réception d'appels par IA à Cochrane, Alberta",
+      "description": "MAGI Labs, à Cochrane en Alberta, crée des sites web, des applications Android, des applications de répartition et des systèmes téléphoniques IA pour les entreprises locales de Calgary et de toute l'Alberta.",
+      "ogLocale": "fr_CA"
+    },
+    "ui": {
+      "skip": "Aller au contenu",
+      "language": "Langue",
+      "theme": "Thème",
+      "quote": "Demander un devis",
+      "aiNote": "Traduit avec l'IA. Parlez-nous directement dans votre langue.",
+      "aiNoteLink": "Nous contacter",
+      "logoAlt": "Logo de MAGI Labs : un savant mage observant les étoiles",
+      "headerLogoAlt": "MAGI Labs"
+    },
+    "hero": {
+      "eyebrow": "Cochrane, Alberta",
+      "h1": "Sites web, applications et systèmes téléphoniques IA pour les entreprises locales.",
+      "sub": "Conçus à Cochrane pour les entreprises de Calgary et de toute l'Alberta, dans les langues que vous et vos clients parlez.",
+      "primary": "Demander un devis",
+      "secondary": "Nos services"
+    },
+    "services": {
+      "title": "Services",
+      "intro": "Pensés pour le fonctionnement réel d'une entreprise locale : barbiers et salons, cliniques et dentistes, garages, restaurants et cafés, entreprises de nettoyage, commerces, transporteurs, ranchs, gens de métier et agences immobilières.",
+      "items": [
+        {
+          "id": "websites",
+          "title": "Sites web",
+          "text": "Un site sur mesure, rapide, facile à trouver sur Google et qui parle la langue de vos clients.",
+          "points": ["Design sur mesure", "Multilingue", "Thèmes interchangeables", "Rapide sur tout téléphone", "Prêt pour la recherche locale"]
+        },
+        {
+          "id": "ai-phone",
+          "title": "Système téléphonique IA",
+          "text": "Un numéro dédié qui répond aux appels en anglais, prend les commandes, réservations et messages, confirme les détails avec l'appelant, puis vous fait un rapport dans votre langue : arabe, turc ou persan.",
+          "points": ["Commandes, réservations et messages", "Détails confirmés avec l'appelant", "Rapports en arabe, turc ou persan", "Peut transférer l'appel à une personne", "L'appelant est informé qu'il parle à un assistant IA et que l'appel peut être enregistré"]
+        },
+        {
+          "id": "dispatch",
+          "title": "Application de répartition et de gestion de flotte",
+          "text": "Pour le camionnage et les autres entreprises de services locales, avec des rôles administrateur, gestionnaire, répartiteur et chauffeur. Les chauffeurs voient une version plus simple.",
+          "points": ["Prospects, réservations et estimations de prix", "Attribution des trajets", "Appels et messages intégrés", "Coordonnées du client et navigation en un geste vers le point de prise en charge dans Google Maps", "Avis automatiques d'heure d'arrivée au client", "Prise et envoi de photos"]
+        },
+        {
+          "id": "android",
+          "title": "Applications Android",
+          "text": "Des applications Android sur mesure pour votre entreprise, pour vos clients ou votre équipe.",
+          "points": []
+        },
+        {
+          "id": "integration",
+          "title": "Intégration IA et API",
+          "text": "Nous connectons l'IA et d'autres services aux outils que votre entreprise utilise déjà.",
+          "points": []
+        }
+      ],
+      "later": "Bientôt : robotique et appareils électroniques.",
+      "cta": "Demander un devis"
+    },
+    "themes": {
+      "title": "Voyez ce site à votre style",
+      "text": "Ce site est notre portfolio. Le contenu reste le même, seul le design change. Choisissez un style et tout le site change. Quel que soit le look que vous voulez, nous pouvons le créer.",
+      "apply": "Appliquer ce style",
+      "active": "Actif"
+    },
+    "how": {
+      "title": "Comment ça marche",
+      "steps": [
+        { "title": "Parlez-nous", "text": "Décrivez votre entreprise et vos besoins, en anglais ou dans votre langue." },
+        { "title": "Un plan clair", "text": "Avant de commencer, nous vous montrons ce que nous allons créer, le délai et le coût." },
+        { "title": "Nous le créons", "text": "Nous concevons, développons et testons, et vous suivez l'avancement." },
+        { "title": "Mise en ligne et soutien", "text": "Nous mettons en ligne et restons proches, à Cochrane, pour les changements et le soutien." }
+      ]
+    },
+    "about": {
+      "title": "À propos de MAGI Labs",
+      "paragraphs": [
+        "MAGI Labs est une entreprise technologique locale basée à Cochrane, en Alberta. Les Mages étaient les savants de la Perse antique qui observaient les étoiles et étudiaient le ciel pour comprendre le monde. Nous portons cette idée dans les outils d'aujourd'hui.",
+        "MAGI Labs a été fondée par Mohammad, professionnel des TI et pilote, qui a toujours travaillé là où la précision compte et où aucun détail ne peut être négligé.",
+        "Nous créons des sites web, des applications et des systèmes téléphoniques IA pour les entreprises locales, dans les langues que parlent vraiment vos clients et votre famille. Que vous teniez un salon à Cochrane ou un restaurant à Calgary, vous ne devriez pas avoir besoin d'un anglais parfait pour gérer une entreprise moderne."
+      ]
+    },
+    "contact": {
+      "title": "Demander un devis",
+      "text": "Parlez-nous de votre entreprise et de vos besoins. Nous vous répondrons avec un devis clair.",
+      "name": "Votre nom",
+      "business": "Nom de l'entreprise",
+      "langPref": "Langue préférée",
+      "message": "De quoi avez-vous besoin ?",
+      "send": "Envoyer la demande",
+      "email": "Courriel",
+      "phone": "Téléphone",
+      "pending": "Le téléphone et le courriel seront bientôt indiqués ici."
+    },
+    "footer": { "line": "Entreprise technologique locale à Cochrane, en Alberta." },
+    "schema": { "serviceArea": ["Cochrane", "Calgary", "Alberta"] }
+  }
+}
