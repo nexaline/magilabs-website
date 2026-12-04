@@ -35,7 +35,7 @@ p { margin: 0 0 1em; }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: var(--header-bg); border-bottom: 1px solid var(--header-border); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
-.brand img { height: 36px; width: auto; }
+.brand img { height: 40px; width: auto; }
 .header-tools { display: flex; align-items: center; gap: .5rem; }
 .menu { position: relative; }
 .menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .4rem; padding: .45rem .75rem; border: 1px solid var(--btn2-border); border-radius: var(--radius-sm); color: var(--btn2-text); font-size: .9rem; white-space: nowrap; }
@@ -53,6 +53,8 @@ p { margin: 0 0 1em; }
   .header-tools { width: 100%; justify-content: space-between; }
   .menu summary { padding: .4rem .55rem; font-size: .85rem; }
   .header-tools .btn-sm { padding: .45rem .7rem; }
+  .header-tools { gap: .35rem; }
+  .menu-lang summary span:last-child, .theme-prefix { display: none; }
 }
 
 /* Buttons */
@@ -72,7 +74,8 @@ p { margin: 0 0 1em; }
 /* Hero */
 .hero { background: var(--hero-bg); padding: clamp(2.5rem, 6vw, 5rem) 0; }
 .hero-inner { display: grid; gap: 2rem; align-items: center; justify-items: center; text-align: center; }
-.hero-logo { width: min(340px, 72vw); }
+.hero-logo { width: min(260px, 62vw); }
+.hero-logo img { width: 100%; height: auto; }
 .hero-text { max-width: 720px; }
 .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; font-weight: 600; color: var(--accent); margin-bottom: .75rem; }
 [dir="rtl"] .eyebrow { letter-spacing: 0; text-transform: none; font-size: .95rem; }
@@ -80,7 +83,7 @@ p { margin: 0 0 1em; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin-top: 1.5rem; }
 @media (min-width: 900px) {
   .hero-inner { grid-template-columns: 5fr 7fr; text-align: start; justify-items: start; }
-  .hero-logo { width: 100%; max-width: 400px; justify-self: center; }
+  .hero-logo { width: 100%; max-width: 320px; justify-self: center; }
   .hero-actions { justify-content: flex-start; }
 }
 

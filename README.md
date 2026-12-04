@@ -15,15 +15,15 @@ Install Node.js once, then in this folder run:
 node build.js
 ```
 
-## Replace the placeholder images (in `docs/assets/`)
+## Logo images (in `docs/assets/`, made from the V12 logo files)
 Keep the same file names:
-- `logo-full.png`: full logo with the scholar (hero only)
-- `logo-header-ondark.png`: cuneiform line + wordmark, light colours (dark themes)
-- `logo-header-onlight.png`: same, dark text and darker orange (light themes)
-- `og-image.png`: 1200 x 630 image shown when the link is shared
+- `logo-full-ondark.webp` and `logo-full-onlight.webp`: full logo with the scholar (hero only)
+- `logo-header-ondark.webp`: cuneiform line + wordmark, light colours (dark themes)
+- `logo-header-onlight.webp`: same, dark text and darker orange (light themes)
+- `og-image.jpg`: 1200 x 630 image shown when the link is shared
 - `favicon.png`: the ring alone, square
 If a logo's size differs, update its width/height in `src/site.json` and run `node build.js`.
-Then sample the exact navy and copper from the logo and update the colour values in `docs/themes/*.css`.
+Brand colours from the logo: navy #0B1A3A, orange #FF8A2E (darker orange #A95A1D for text on light backgrounds).
 
 ## Add phone, email, Persian name, domain
 Fill in `email`, `phone`, `persianName` and `url` in `src/site.json`, then run `node build.js`.

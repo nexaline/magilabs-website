@@ -31,7 +31,7 @@ function schema(lang, c) {
     description: c.meta.description,
     url: pageUrl(lang),
     image: `${base}/${site.ogImage}`,
-    logo: `${base}/${site.logoFull.src}`,
+    logo: `${base}/${site.appleIcon}`,
     address: { '@type': 'PostalAddress', addressLocality: 'Cochrane', addressRegion: 'AB', addressCountry: 'CA' },
     areaServed: c.schema.serviceArea.map(n => ({ '@type': n === 'Alberta' ? 'AdministrativeArea' : 'City', name: n })),
     knowsLanguage: ['en', 'fa', 'ar', 'tr', 'fr']
@@ -58,7 +58,7 @@ function langSwitcher(lang, c) {
 function themeSwitcher(lang, c) {
   const items = themes.map(t =>
     `<li><button type="button" data-set-theme="${t.id}" aria-pressed="${t.id === site.defaultTheme}"><span class="dot" style="--d1:${t.swatch.bg};--d2:${t.swatch.accent}" aria-hidden="true"></span>${esc(t.name[lang])}</button></li>`).join('');
-  return `<details class="menu menu-theme"><summary><span class="menu-icon" aria-hidden="true">◐</span><span>${esc(c.ui.theme)}: <b data-theme-label>${esc(themes.find(t => t.id === site.defaultTheme).name[lang])}</b></span></summary><ul class="menu-list">${items}</ul></details>`;
+  return `<details class="menu menu-theme"><summary><span class="menu-icon" aria-hidden="true">◐</span><span><span class="theme-prefix">${esc(c.ui.theme)}: </span><b data-theme-label>${esc(themes.find(t => t.id === site.defaultTheme).name[lang])}</b></span></summary><ul class="menu-list">${items}</ul></details>`;
 }
 
 function page(lang) {
@@ -114,7 +114,7 @@ function page(lang) {
   <meta property="og:locale" content="${c.meta.ogLocale}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../${site.favicon}">
-  <link rel="preload" as="image" href="../${site.logoFull.src}">
+  <link rel="apple-touch-icon" href="../${site.appleIcon}">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" id="theme-css" href="../themes/${site.defaultTheme}.css">
   <script>(function(){try{var t=localStorage.getItem('magi-theme'),ok=${JSON.stringify(themeIds)};if(t&&t!=='${site.defaultTheme}'&&ok.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);document.getElementById('theme-css').href='../themes/'+t+'.css';}}catch(e){}})();</script>
@@ -140,7 +140,10 @@ ${ai ? `  <div class="ai-note" role="note"><div class="container">${esc(c.ui.aiN
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-inner">
-        <img class="hero-logo" src="../${site.logoFull.src}" width="${site.logoFull.width}" height="${site.logoFull.height}" alt="${esc(c.ui.logoAlt)}" fetchpriority="high">
+        <div class="hero-logo">
+          <img class="logo-ondark" src="../${site.logoFullOnDark.src}" width="${site.logoFullOnDark.width}" height="${site.logoFullOnDark.height}" alt="${esc(c.ui.logoAlt)}" fetchpriority="high">
+          <img class="logo-onlight" src="../${site.logoFullOnLight.src}" width="${site.logoFullOnLight.width}" height="${site.logoFullOnLight.height}" alt="${esc(c.ui.logoAlt)}" loading="lazy">
+        </div>
         <div class="hero-text">
           <p class="eyebrow">${esc(c.hero.eyebrow)}</p>
           <h1 id="hero-title">${esc(c.hero.h1)}</h1>

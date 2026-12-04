@@ -2,7 +2,7 @@
 :root {
   --bg: #12234B; --bg-alt: transparent; --surface: rgba(255,255,255,.08); --surface-border: rgba(255,255,255,.18);
   --text: #EEF1F8; --muted: #C3CBDA; --heading: #FFFFFF;
-  --accent: #E08A45; --accent-hover: #EE9C5A; --on-accent: #10203F; --focus: #FFC08A;
+  --accent: #FF8A2E; --accent-hover: #FFA65C; --on-accent: #10203F; --focus: #FFC08A;
   --btn2-bg: rgba(255,255,255,.08); --btn2-text: #FFFFFF; --btn2-border: rgba(255,255,255,.3);
   --header-bg: rgba(18,35,75,.45); --header-border: rgba(255,255,255,.14); --menu-bg: rgba(30,50,95,.92);
   --hero-bg: transparent; --radius: 20px; --radius-sm: 12px;
@@ -10,7 +10,7 @@
   --blur: blur(16px) saturate(150%);
   --logo-ondark: inline-block; --logo-onlight: none;
 }
-body { background: linear-gradient(160deg, #0E1B3D 0%, #1B3266 45%, #3A3F6B 75%, #6B4A3E 100%) fixed; }
+body { background: linear-gradient(160deg, #0B1A3A 0%, #16305E 45%, #3A3F6B 75%, #6B4A3E 100%) fixed; }
 .step { border-top: 0; border: 1px solid var(--surface-border); border-radius: var(--radius); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); box-shadow: var(--shadow); }
 .theme-card { backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
 .contact-form input, .contact-form select, .contact-form textarea { background: rgba(255,255,255,.06); }

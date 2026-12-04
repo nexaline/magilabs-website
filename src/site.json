@@ -4,12 +4,43 @@
   "phone": "",
   "persianName": "",
   "defaultTheme": "cosmic",
-  "languages": ["en", "fa", "ar", "tr", "fr"],
-  "aiTranslated": ["ar", "tr", "fr"],
-  "rtl": ["fa", "ar"],
-  "logoFull": { "src": "assets/logo-full.png", "width": 520, "height": 520 },
-  "logoHeaderOnDark": { "src": "assets/logo-header-ondark.png", "width": 220, "height": 48 },
-  "logoHeaderOnLight": { "src": "assets/logo-header-onlight.png", "width": 220, "height": 48 },
-  "ogImage": "assets/og-image.png",
-  "favicon": "assets/favicon.png"
+  "languages": [
+    "en",
+    "fa",
+    "ar",
+    "tr",
+    "fr"
+  ],
+  "aiTranslated": [
+    "ar",
+    "tr",
+    "fr"
+  ],
+  "rtl": [
+    "fa",
+    "ar"
+  ],
+  "logoHeaderOnDark": {
+    "src": "assets/logo-header-ondark.webp",
+    "width": 440,
+    "height": 90
+  },
+  "logoHeaderOnLight": {
+    "src": "assets/logo-header-onlight.webp",
+    "width": 440,
+    "height": 90
+  },
+  "ogImage": "assets/og-image.jpg",
+  "favicon": "assets/favicon.png",
+  "logoFullOnDark": {
+    "src": "assets/logo-full-ondark.webp",
+    "width": 506,
+    "height": 990
+  },
+  "logoFullOnLight": {
+    "src": "assets/logo-full-onlight.webp",
+    "width": 506,
+    "height": 990
+  },
+  "appleIcon": "assets/apple-touch-icon.png"
 }

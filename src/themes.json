@@ -1,7 +1,7 @@
 [
   {
     "id": "cosmic",
-    "swatch": { "bg": "#0B1633", "surface": "#16244A", "accent": "#C8732E", "text": "#FFFFFF" },
+    "swatch": { "bg": "#0B1A3A", "surface": "#13284F", "accent": "#FF8A2E", "text": "#FFFFFF" },
     "name": { "en": "Cosmic", "fa": "کیهانی", "ar": "كوني", "tr": "Kozmik", "fr": "Cosmique" },
     "desc": {
       "en": "Deep navy and copper, taken from our logo.",
@@ -13,7 +13,7 @@
   },
   {
     "id": "solid",
-    "swatch": { "bg": "#FFFFFF", "surface": "#0E1B3D", "accent": "#C8732E", "text": "#0E1B3D" },
+    "swatch": { "bg": "#FFFFFF", "surface": "#0B1A3A", "accent": "#FF8A2E", "text": "#0E1B3D" },
     "name": { "en": "Solid", "fa": "ساده و محکم", "ar": "صلب", "tr": "Klasik", "fr": "Classique" },
     "desc": {
       "en": "Solid colour blocks and a clear, familiar structure.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "glass",
-    "swatch": { "bg": "#14264F", "surface": "rgba(255,255,255,0.16)", "accent": "#E08A45", "text": "#FFFFFF" },
+    "swatch": { "bg": "#14264F", "surface": "rgba(255,255,255,0.16)", "accent": "#FF8A2E", "text": "#FFFFFF" },
     "name": { "en": "Glass", "fa": "شیشه‌ای", "ar": "زجاجي", "tr": "Cam", "fr": "Verre" },
     "desc": {
       "en": "Frosted, layered panels over soft colour.",
